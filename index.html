@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Магазин товаров</title>
+    <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🛍️ Каталог товаров</h1>
+            <p>Fake Store API • Интерактивный магазин</p>
+        </header>
+
+        <div class="controls">
+            <button id="loadBtn">📦 Загрузить товары</button>
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="🔍 Поиск по названию..." disabled />
+            </div>
+            <button id="sortBtn" class="sort-btn" disabled> 💰 Сортировать по цене
+            </button>
+        </div>
+        <div id="error" class="message error"></div>
+        <div id="loading" class="message loading">⏳ Загрузка товаров...</div>
+        <div id="products" class="products-grid"></div>
+    </div>
+    <script src="./main.js"></script>
+</body>
+
+</html>
